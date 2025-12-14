@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Encuesta de Soporte Técnico</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    padding: 20px;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  }
+
+  h1 {
+    text-align: center;
+    color: #2c5364;
+    margin-bottom: 30px;
+  }
+
+  .question {
+    margin-bottom: 25px;
+    padding: 15px;
+    border-left: 5px solid #2c5364;
+    background: #f9fbfc;
+    border-radius: 8px;
+  }
+
+  .question h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+  }
+
+  label {
+    display: block;
+    margin: 6px 0;
+    cursor: pointer;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 30px;
+    padding: 14px;
+    font-size: 18px;
+    background: #2c5364;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background: #1b3a4b;
+  }
+
+  /* Pantalla de gracias */
+  .thanks {
+    display: none;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .thanks h2 {
+    color: #2c5364;
+    margin-bottom: 15px;
+  }
+
+  .thanks p {
+    font-size: 18px;
+    color: #555;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 id="title">📊 Encuesta de Soporte Técnico</h1>
+
+<form id="encuesta">
+
+<div class="question">
+<h3>1. ¿Con qué frecuencia tiene problemas técnicos?</h3>
+<label><input type="radio" name="frecuencia" value="Muy frecuente" required> Muy frecuente (cada semana)</label>
+<label><input type="radio" name="frecuencia" value="Frecuente"> Frecuente (cada mes)</label>
+<label><input type="radio" name="frecuencia" value="Ocasional"> Ocasional (3–6 meses)</label>
+<label><input type="radio" name="frecuencia" value="Rara vez"> Rara vez (1 vez al año)</label>
+<label><input type="radio" name="frecuencia" value="Nunca"> Nunca</label>
+</div>
+
+<div class="question">
+<h3>2. ¿Qué tan difícil le resulta resolverlo por su cuenta?</h3>
+<label><input type="radio" name="dificultad" value="Muy difícil" required> Muy difícil</label>
+<label><input type="radio" name="dificultad" value="Difícil"> Difícil</label>
+<label><input type="radio" name="dificultad" value="Moderado"> Moderado</label>
+<label><input type="radio" name="dificultad" value="Fácil"> Fácil</label>
+<label><input type="radio" name="dificultad" value="Muy fácil"> Muy fácil</label>
+</div>
+
+<div class="question">
+<h3>3. ¿Ha contratado servicios técnicos anteriormente?</h3>
+<label><input type="radio" name="experiencia" value="Muchas veces" required> Sí, muchas veces</label>
+<label><input type="radio" name="experiencia" value="Varias veces"> Sí, varias veces</label>
+<label><input type="radio" name="experiencia" value="Pocas veces"> Sí, pocas veces</label>
+<label><input type="radio" name="experiencia" value="Me gustaría"> No, pero me gustaría</label>
+<label><input type="radio" name="experiencia" value="No me interesa"> No, no me interesa</label>
+</div>
+
+<div class="question">
+<h3>4. ¿Qué tan probable es que contrate un nuevo servicio confiable?</h3>
+<label><input type="radio" name="probabilidad" value="Muy probable" required> Muy probable</label>
+<label><input type="radio" name="probabilidad" value="Probable"> Probable</label>
+<label><input type="radio" name="probabilidad" value="Posiblemente"> Posiblemente</label>
+<label><input type="radio" name="probabilidad" value="Poco probable"> Poco probable</label>
+<label><input type="radio" name="probabilidad" value="Nada probable"> Nada probable</label>
+</div>
+
+<div class="question">
+<h3>5. ¿Cuánto estaría dispuesto a pagar por una visita técnica?</h3>
+<label><input type="radio" name="precio" value="Menos de 10" required> Menos de $10</label>
+<label><input type="radio" name="precio" value="10-20"> Entre $10 y $20</label>
+<label><input type="radio" name="precio" value="20-30"> Entre $20 y $30</label>
+<label><input type="radio" name="precio" value="30-50"> Entre $30 y $50</label>
+<label><input type="radio" name="precio" value="Más de 50"> Más de $50</label>
+</div>
+
+<div class="question">
+<h3>6. ¿Qué modalidad de servicio preferiría?</h3>
+<label><input type="radio" name="modalidad" value="Domicilio" required> Servicio a domicilio/oficina</label>
+<label><input type="radio" name="modalidad" value="Taller"> Llevar el equipo a un taller</label>
+<label><input type="radio" name="modalidad" value="Remoto"> Soporte remoto</label>
+<label><input type="radio" name="modalidad" value="Urgente"> Servicio inmediato</label>
+<label><input type="radio" name="modalidad" value="Cualquiera"> Cualquier modalidad</label>
+</div>
+
+<div class="question">
+<h3>7. ¿Qué tan importante es que el servicio tenga garantía?</h3>
+<label><input type="radio" name="garantia" value="Extremadamente importante" required> Extremadamente importante</label>
+<label><input type="radio" name="garantia" value="Muy importante"> Muy importante</label>
+<label><input type="radio" name="garantia" value="Moderado"> Moderadamente importante</label>
+<label><input type="radio" name="garantia" value="Poco importante"> Poco importante</label>
+<label><input type="radio" name="garantia" value="No importante"> No es importante</label>
+</div>
+
+<div class="question">
+<h3>8. ¿Contrataría un servicio nuevo si ofrece precios más bajos?</h3>
+<label><input type="radio" name="nuevo" value="Definitivamente sí" required> Definitivamente sí</label>
+<label><input type="radio" name="nuevo" value="Probablemente sí"> Probablemente sí</label>
+<label><input type="radio" name="nuevo" value="Tal vez"> Tal vez</label>
+<label><input type="radio" name="nuevo" value="Probablemente no"> Probablemente no</label>
+<label><input type="radio" name="nuevo" value="Definitivamente no"> Definitivamente no</label>
+</div>
+
+<div class="question">
+<h3>9. ¿Qué tan rápido necesita atención?</h3>
+<label><input type="radio" name="tiempo" value="Inmediato" required> Inmediatamente</label>
+<label><input type="radio" name="tiempo" value="Mismo día"> El mismo día</label>
+<label><input type="radio" name="tiempo" value="1-2 días"> En 1–2 días</label>
+<label><input type="radio" name="tiempo" value="3-5 días"> En 3–5 días</label>
+<label><input type="radio" name="tiempo" value="Sin prisa"> No tengo prisa</label>
+</div>
+
+<div class="question">
+<h3>10. ¿Por qué medio preferiría contactarnos?</h3>
+<label><input type="radio" name="contacto" value="WhatsApp" required> WhatsApp</label>
+<label><input type="radio" name="contacto" value="Llamada"> Llamada telefónica</label>
+<label><input type="radio" name="contacto" value="Redes"> Redes sociales</label>
+<label><input type="radio" name="contacto" value="Correo"> Correo electrónico</label>
+<label><input type="radio" name="contacto" value="Web"> Sitio web</label>
+</div>
+
+<button type="submit">Enviar encuesta</button>
+</form>
+
+<div class="thanks" id="thanks">
+  <h2>Gracias por responder todas las preguntas</h2>
+  <p>Gracias por ayudarnos a mejorar nuestro servicio.</p>
+</div>
+
+</div>
+
+<script>
+document.getElementById("encuesta").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const data = new FormData(this);
+
+  fetch("https://script.google.com/macros/s/AKfycbyPXTJOm9vtqucW1FAVGe6uB5-GKLrJNhHUCcKClLXiYMvxJpSoaksxxxGLDhlZwh6I/exec", {
+    method: "POST",
+    body: data
+  })
+  .then(() => {
+    this.style.display = "none";
+    document.getElementById("title").style.display = "none";
+    document.getElementById("thanks").style.display = "block";
+  })
+  .catch(() => alert("Error al enviar la encuesta"));
+});
+</script>
+
+</body>
+</html>
